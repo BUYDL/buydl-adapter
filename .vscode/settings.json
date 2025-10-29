@@ -1,0 +1,23 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "eslint.runtime": "node",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+
+  // Format on save
+  "editor.formatOnSave": true,
+
+  // Set Prettier as default formatter
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Optional: organize imports on save
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "never"
+  },
+
+  "prettier.prettierPath": "node_modules/prettier",
+
+  // Optional: if using ESLint + Prettier together
+  "eslint.format.enable": false,
+
+  "css.validate": false
+}
